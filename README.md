@@ -1,5 +1,5 @@
 ## Hi, I'm a Puma
-<img width="735" height="675" alt="бегемотик" src="https://github.com/user-attachments/assets/9707637a-2c82-435b-8775-c60fb237072d" />
+<img width="1500" height="500" alt="бегемотик" src="https://github.com/user-attachments/assets/9707637a-2c82-435b-8775-c60fb237072d" />
 
 
 ## ?? About me
