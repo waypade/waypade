@@ -4,7 +4,7 @@
 
 ## ?? About me
 <I am a student at the best educational institution in the world.!--
-**waypade/waypade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 
 -->
