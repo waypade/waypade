@@ -7,5 +7,7 @@ I am a student at the best educational institution in the world.
 
 My [dad](https://github.com/Sinaaisi)
 
+Telegram:@waypade
+
 My [grandfather](https://github.com/n1rka)
 
